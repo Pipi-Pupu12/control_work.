@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop Admin</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__container">
+    <h2>Shop Admin</h2>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- CREATE -->
+  <section class="card">
+    <h3>Create product</h3>
+    <form class="form">
+      <input type="text" id="title" placeholder="Title" required />
+      <input type="text" id="description" placeholder="Description" required />
+      <input type="number" id="price" placeholder="Price" required />
+      <input type="file" id="image" required />
+      <button type="submit">Create</button>
+    </form>
+  </section>
+
+  <!-- SEARCH -->
+  <section class="card">
+    <h3>Search product by ID</h3>
+    <div class="search">
+      <input type="text" id="searchInput" placeholder="Product ID" />
+      <button id="searchBtn">Search</button>
+    </div>
+  </section>
+
+  <!-- MESSAGE -->
+  <p id="message"></p>
+
+  <!-- PRODUCTS -->
+  <section class="card">
+    <h3>Products list</h3>
+    <button id="loadBtn">Load all products</button>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Title</th>
+          <th>Price</th>
+          <th>Status</th>
+          <th>Image</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="productsTable"></tbody>
+    </table>
+  </section>
+
+</main>
+
+<script src="./main.js"></script>
+</body>
+</html>
