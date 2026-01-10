@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Менеджер товаров</h1>
+        <nav>
+            <a href="index.html" class="nav-link active">Главная</a>
+            <a href="create.html" class="nav-link">Добавить товар</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="filters">
+            <input type="text" id="search" placeholder="Поиск по названию...">
+            
+            <select id="statusFilter">
+                <option value="all">Все статусы</option>
+                <option value="active">Active</option>
+                <option value="inactive">Inactive</option>
+                <option value="sale">Sale</option>
+            </select>
+
+            <select id="sortPrice">
+                <option value="default">Сортировка (цена)</option>
+                <option value="asc">Дешевле</option>
+                <option value="desc">Дороже</option>
+            </select>
+        </section>
+
+        <div id="status-message"></div>
+
+        <div class="products-container" id="productsList"></div>
+    </main>
+
+    <script src="main.js"></script>
+    <script src="api.js"></script>
+</body>
+</html>

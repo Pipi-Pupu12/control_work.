@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header {
+    border-bottom: 2px solid #000;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #000;
+    margin-left: 20px;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-link.active {
+    text-decoration: underline;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+input, select {
+    border: 1px solid #000;
+    padding: 8px 12px;
+    outline: none;
+    font-family: inherit;
+}
+
+input:focus {
+    background-color: #f0f0f0;
+}
+
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    border: 1px solid #000;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    box-shadow: 8px 8px 0px #000;
+    transform: translate(-4px, -4px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    filter: grayscale(100%); 
+    border-bottom: 1px solid #000;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+.card .price {
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 2px 8px;
+    font-size: 11px;
+    text-transform: uppercase;
+    border: 1px solid #000;
+    margin-bottom: 15px;
+    align-self: flex-start;
+}
+
+.active { background: #000; color: #fff; }
+.inactive { background: #ccc; color: #000; }
+.sale { background: #eee; color: #000; border-style: dashed; }
+
+.btns {
+    margin-top: auto;
+    display: flex;
+    gap: 10px;
+}
+
+.btn-detail, .btn-delete {
+    flex: 1;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    border: 1px solid #000;
+}
+
+.btn-detail {
+    background: #000;
+    color: #fff;
+}
+
+.btn-delete {
+    background: #fff;
+    color: #000;
+}
+
+.btn-delete:hover {
+    background: #000;
+    color: #fff;
+}
+
+.error-msg {
+    color: #fff;
+    background: #000;
+    padding: 20px;
+    text-align: center;
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Добавить товар</title>
+</head>
+<body>
+    <header class="header">
+        <h1>Новый товар</h1>
+        <a href="index.html" class="nav-link">Назад</a>
+    </header>
+    <main class="container">
+        <form id="createForm" class="mono-form">
+            <input type="text" id="title" placeholder="Название (мин. 3 символа)" required minlength="3">
+            <textarea id="description" placeholder="Описание (мин. 10 символов)" required minlength="10"></textarea>
+            <input type="number" id="price" placeholder="Цена" required min="1">
+            <input type="text" id="image" placeholder="Ссылка на изображение (URL)">
+            <select id="status">
+                <option value="active">Active</option>
+                <option value="inactive">Inactive</option>
+                <option value="sale">Sale</option>
+            </select>
+            <button type="submit" class="btn-detail">Создать товар</button>
+        </form>
+    </main>
+    <script type="module" src="create.js"></script>
+</body>
+</html>

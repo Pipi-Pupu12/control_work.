@@ -1,0 +1,18 @@
+[
+  {
+    "id": "897ac1b1-c56f-444d-b46c-472e58c3d145",
+    "title": "1string",
+    "description": "string2",
+    "price": 0,
+    "image": null,
+    "status": "string"
+  },
+  {
+    "id": "495c413a-adcf-4e97-8a57-fed90565c8c1",
+    "title": "ыфыфы",
+    "description": "ыыыыыыыыыыыы",
+    "price": 12,
+    "image": null,
+    "status": "active"
+  }
+]
